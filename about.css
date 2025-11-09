@@ -1,0 +1,79 @@
+    body {
+      background-image: url("bg.jpg");
+      background-attachment: fixed;
+      background-size: cover;
+      margin: 0;
+      padding: 0;
+      font-family: sans-serif;
+      color: white;
+    }
+
+    header {
+      background-color: #2727272b;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 10px;
+    }
+
+    header a {
+      margin: 10px;
+      color: white;
+      font-size: 20px;
+      text-decoration: none;
+      transition: all 0.5s;
+    }
+
+    header a:hover {
+      color: #732493;
+    }
+
+    #container {
+      background: linear-gradient(rgba(97, 37, 216, 0.217), rgba(149, 32, 203, 0.299));
+      margin: 40px;
+      border-radius: 18px;
+      backdrop-filter: blur(20px);
+      padding: 30px;
+      animation: glow 3s infinite;
+    }
+
+    @keyframes glow {
+      50% { box-shadow: 0 0 40px blueviolet; }
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      background: linear-gradient(90deg, #732493, #802be8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .highlight {
+      font-weight: bold;
+      color: #d1b3ff;
+    }
+
+    @media (max-width: 769px) {
+      h1 { font-size: 2rem; }
+      p { font-size: 16px; }
+    }
+
+    @media (max-width: 426px) {
+      h1 { 
+        font-size: 1.5rem;
+     }
+      p { 
+        font-size: 14px;
+     }
+    #container { 
+        margin: 15px; 
+        padding: 15px; 
+    }
+    }
